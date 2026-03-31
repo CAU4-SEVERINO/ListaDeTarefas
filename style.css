@@ -1,0 +1,116 @@
+@import url('https://fonts.googleapis.com/css2?family=BioRhyme:wght@200..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: #F3F4F4;
+}
+
+.app{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100vw;
+    min-height: 100vh;
+}
+
+.todo-list{
+    background-color: #853953;
+    font-family: "Poppins", poppins;
+    padding: 1rem;
+    min-width: 400px;
+    min-height: 300px;
+    border-radius: 10px;
+}
+
+.title{
+    color: #F3F4F4;
+    text-align: center;
+    font-family: "BioRhyme", serif;
+    font-size: 1.5rem;
+    border-bottom: 1px solid #F3F4F4;
+}
+
+.form{
+    display: flex;
+    justify-content: center;
+    margin-top: 2rem;
+}
+
+.form-input,
+.form-button{
+    padding: 0.75rem;
+    font-size: 0.75rem;
+    border-radius: 5px;
+}
+
+.form-input{
+    outline: none;
+    background-color: #F3F4F4;
+    border-color: rgba(255, 255, 255, 0.1)
+}
+
+.form-button{
+    border: 1px;
+    background: #F3F4F4;
+    text-transform: uppercase;
+    cursor: pointer;
+    margin-left: 0.25rem;
+}
+
+.form-button:hover{
+    color: #F3F4F4;
+    background-color: #612D53;
+}
+
+.list{
+    list-style: none;
+    width: 100%;
+}
+
+.task{
+    background-color: #914862;
+    color: #F3F4F4;
+    padding: 1rem 3rem;
+    margin-top: 0.5rem;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.check-button{
+    background-color: #F3F4F4;
+    border: none;
+    box-shadow: 0 0 8px;
+    outline: none;
+    border-radius: 2px;
+    cursor: pointer;
+    padding: 0.3rem;
+}
+
+.concluida .content{
+    text-decoration: line-through;
+}
+
+.delete-button{
+    background-color: #F3F4F4;
+    border: none;
+    box-shadow: 0 0 8px;
+    outline: none;
+    border-radius: 2px;
+    cursor: pointer;
+    padding: 0.3rem;
+}
+
+.edit-button{
+    background-color: #F3F4F4;
+    border: none;
+    box-shadow: 0 0 8px;
+    outline: none;
+    border-radius: 2px;
+    cursor: pointer;
+    padding: 0.3rem;
+}
